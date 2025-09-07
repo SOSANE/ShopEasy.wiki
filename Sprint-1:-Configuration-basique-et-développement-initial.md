@@ -1,4 +1,3 @@
-## Sprint 1: Configuration basique et développement initial
 
 **SE-01 - Initialisation du projet:** Changer les noms des containers/dossiers/titre pour l'associer au projet `ShopEasy`. Changer la documentation si nécessaire pour refléter le nom du projet, incluant le `README.md`. Avec une description sur le répertoire. Ajouter une section `Contribution` dans le `README.md`. Modifier le `.github/pull_request_template.md` avec une checklist approprié. Tous les autres tickets dépendent sur celle-ci.
 
