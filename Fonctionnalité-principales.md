@@ -27,7 +27,7 @@ Ressources backend:
 Inclue dans la section [Recherche full-text avec filtres avancés](#recherche-full-text-avec-filtres-avancés)
 
 ### Gestion des stocks et alertes de rupture
-...
+La table `product` doit avoir une colonne pour représenter la quantité d'un produit donné. On doit implémenter une fonctionnalité qui envoie des alertes lorsque la quantité d'un produit donné est en dessous d'un certain minimum. L'alerte peut être reçu par l'administrateur et par les clients qui ont mis le produit en question dans leur wishlist.
 
 ## Expérience client
 ### Navigation intuitive avec breadcrumbs
