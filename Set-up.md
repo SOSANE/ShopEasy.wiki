@@ -27,7 +27,8 @@ Ouvrir le fichier `C:\Users\<username>\AppData\Roaming\Code\User\settings.json` 
 "python.defaultInterpreterPath": "C:/Users/<username>/AppData/Local/Programs/Python/Python313/python",
 "python.analysis.autoImportCompletions": true,
 "[python]": {  
-"editor.defaultFormatter": "ms-python.black-formatter",
+"editor.defaultFormatter": "ms-python.black-formatter"
+ },
 "editor.formatOnType": true
 "[javascriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
