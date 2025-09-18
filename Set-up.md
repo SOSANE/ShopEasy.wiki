@@ -29,7 +29,9 @@ Ouvrir le fichier `C:\Users\<username>\AppData\Roaming\Code\User\settings.json` 
 "[python]": {  
 "editor.defaultFormatter": "ms-python.black-formatter",
 "editor.formatOnType": true
-}
+"[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
 ```
 ### Exécuter le projet
 ```sh
