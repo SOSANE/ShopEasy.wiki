@@ -22,7 +22,3 @@ Le ou les `reviewers` peuvent laisser des commentaires pour s'assurer de la qual
 Quand le `reviewer` est satisfait de la qualité du code, cette personne peut l'approuver. C'est qu'après l'approbation du `reviewer` que l'on peut merge la branche sur `develop`. Après le merge, on peut changer le statut du ticket à `Done`.
 
 Lorsque plusieurs tickets ont été merge sur `develop`, on peut créer une nouvelle branche à partir de celle-ci et l'appeller dans le format `Release-X.X.X`. Ensuite, il protéger cette nouvelle branche pour interdire les merge et les push sur celle-ci. Ensuite, on peut faire une nouvelle pull request sur `main` pour sortir une nouvelle `release`.
-
-## Sprints
-- [Sprint 1](#)
-- [Sprint 2](#)
